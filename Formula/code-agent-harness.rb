@@ -3,9 +3,9 @@ require "shellwords"
 class CodeAgentHarness < Formula
   desc "Standardized engineering workflows for AI coding tools"
   homepage "https://github.com/alonsovndev/code-agent-harness"
-  url "https://github.com/alonsovndev/code-agent-harness/releases/download/v0.2.0/code-agent-harness-v0.2.0.tar.gz"
-  version "0.2.0"
-  sha256 "6a636ea0fbe97fdd750c10f495733350568e9f9b10f7f08b5e23ba07a7590795"
+  url "https://github.com/alonsovndev/code-agent-harness/releases/download/v0.3.0/code-agent-harness-v0.3.0.tar.gz"
+  version "0.3.0"
+  sha256 "907b58420f6bd3c976dc0465192e9c991bdc5b6feece9b084a33b6d210a87f37"
   license "MIT"
 
   def install
